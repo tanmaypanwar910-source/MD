@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #f1f8e9;
+}
+
+/* Header */
+header {
+    background: #66bb6a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Nav */
+nav {
+    text-align: center;
+    background: #81c784;
+    padding: 10px;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+/* Card */
+.card {
+    background: #ffffff;
+    border-left: 5px solid #4caf50;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Planner center box */
+.planner {
+    width: 55%;
+    margin: 40px auto;
+    background: #dcedc8;
+    border: 2px dashed #4caf50;
+}
+
+/* Skills one column */
+.container .grid:last-of-type {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+/* Footer */
+footer {
+    background: #66bb6a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
